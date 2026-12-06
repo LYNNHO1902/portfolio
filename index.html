@@ -1,355 +1,985 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Portfolio – Data & IA</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Portfolio de Lynnho INGAGA - Machine Learning, Deep Learning, Computer Vision, NLP et MLOps.">
+    <meta name="author" content="Lynnho INGAGA">
+    <title>Lynnho INGAGA | Data Scientist — Machine Learning & Deep Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
+
+<!-- NAVIGATION -->
 <nav class="navbar">
     <div class="nav-container">
-        <a href="#about" class="nav-logo">Portfolio IA</a>
+        <a href="#home" class="nav-logo">
+            <span class="logo-mark">LI</span>
+            <span>LYNNHO INGAGA</span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
         <ul class="nav-menu">
+            <li><a href="#home">Accueil</a></li>
             <li><a href="#about">À propos</a></li>
             <li><a href="#projects">Projets</a></li>
+            <li><a href="#skills">Compétences</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </div>
 </nav>
-<header class="header">
-    <h1>Portfolio – Informatique,Data & Intelligence Artificielle</h1>
-    <p>Étudiant en Master Data & IA(septembre 2026) – Recherche d’alternance (2026-2028)</p>
+
+<!-- HERO -->
+<header id="home" class="hero">
+    <div class="hero-content">
+        <p class="eyebrow">PORTFOLIO · DATA & INTELLIGENCE ARTIFICIELLE</p>
+
+        <h1>
+            Data Scientist
+            <span class="gradient-text">Machine Learning & Deep Learning</span>
+        </h1>
+
+        <h2 class="hero-subtitle">Machine Learning · Deep Learning · Computer Vision</h2>
+
+        <p class="hero-description">
+            Étudiant en Master Data & Intelligence Artificielle,
+            je développe des solutions basées sur le Machine Learning
+            et le Deep Learning, de la préparation des données
+            jusqu'à l'intégration des modèles dans des applications concrètes.
+        </p>
+
+        <div class="hero-tags">
+            <span>Machine Learning</span>
+            <span>Deep Learning</span>
+            <span>Computer Vision</span>
+            <span>NLP & LLM</span>
+            <span>MLOps</span>
+        </div>
+
+        <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Découvrir mes projets</a>
+            <a href="#contact" class="btn btn-secondary">Me contacter</a>
+        </div>
+
+        <div class="hero-links">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/lynnho-ingaga-39716732b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="hero-image-frame">
+            <img src="images/CV.jpeg" alt="Portrait de Lynnho INGAGA">
+        </div>
+        <div class="hero-floating-card">
+            <span class="status-dot"></span>
+            Data & AI Projects
+        </div>
+    </div>
 </header>
 
-<main class="container">
-    <section id="about" class="about">
-    <h2>À propos de moi</h2>
-    <div class="about-content">
-            <img src="images/CV.jpeg" alt="Photo professionnelle">
-            <div class="about-text">
-    <p>
-        Étudiant actuellement en bachelor3 en adminstrtion devOps et préparant son master DATA et Intelligence Artificielle a partir de septembre 2026, j'epprouve un grand interet
-         à la programmation, l’analyse de données, au machine learning et aux
-        applications concrètes de l’IA.  
-        J’aime concevoir des projets de bout en bout, de l’exploration des données
-        jusqu’au déploiement d’applications, je me forme également en autonomie afin de developper plusieurs compétence et avoir toujours un coup d'avance.
-    </p>
+<main>
+
+<!-- À PROPOS -->
+<section id="about" class="section about-section">
+    <div class="section-heading">
+        <p class="eyebrow">QUI SUIS-JE ?</p>
+        <h2>À propos de moi</h2>
     </div>
-     </div>
+
+    <div class="about-grid">
+        <div class="about-text">
+            <h3>De la donnée à la solution.</h3>
+
+            <p>
+                Actuellement en Master Data & Intelligence Artificielle,
+                je m'intéresse à la conception de systèmes intelligents
+                capables de répondre à des problématiques concrètes.
+            </p>
+
+            <p>
+                Mes expériences personnelles m'ont amené à travailler
+                sur différents domaines : apprentissage automatique,
+                réseaux de neurones, vision par ordinateur, traitement
+                du langage naturel et systèmes de recommandation.
+            </p>
+
+            <p>
+                J'accorde une importance particulière à la démarche
+                de bout en bout : compréhension du problème,
+                préparation des données, entraînement et évaluation
+                des modèles, puis intégration dans une application.
+            </p>
+
+            <p>
+                Je développe également mes compétences en industrialisation
+                et en pratiques MLOps afin de mieux comprendre le passage
+                de l'expérimentation à des solutions exploitables.
+            </p>
+        </div>
+
+        <div class="about-details">
+            <div class="detail-card">
+                <span class="detail-number">01</span>
+                <h4>Machine Learning</h4>
+                <p>Modélisation, entraînement et évaluation.</p>
+            </div>
+
+            <div class="detail-card">
+                <span class="detail-number">02</span>
+                <h4>Deep Learning</h4>
+                <p>Réseaux de neurones et modèles pré-entraînés.</p>
+            </div>
+
+            <div class="detail-card">
+                <span class="detail-number">03</span>
+                <h4>Computer Vision & NLP</h4>
+                <p>Analyse d'images et traitement du langage.</p>
+            </div>
+
+            <div class="detail-card">
+                <span class="detail-number">04</span>
+                <h4>Industrialisation</h4>
+                <p>API, conteneurisation et supervision.</p>
+            </div>
+        </div>
+    </div>
 </section>
 
-
-    <!-- ===== SECTION PROJETS ===== -->
-    <section id="projects" class="projects">
-
-        <!-- PROJET 1 -->
-        <div class="project-card">
-            <div class="gallery">
-        <a href="#auto1"><img src="images/pcarburant.png" alt=""></a>
-        <a href="#auto2"><img src="images/pannee.png" alt=""></a>
-        <a href="#auto3"><img src="images/pmodele.png" alt=""></a>
+<!-- PROJETS -->
+<section id="projects" class="section projects-section">
+    <div class="section-heading">
+        <p class="eyebrow">RÉALISATIONS</p>
+        <h2>Mes projets</h2>
+        <p>
+            Des expérimentations en intelligence artificielle
+            et des applications développées autour de problématiques concrètes.
+        </p>
     </div>
-            <div class="project-content">
-                <h2>Analyse des facteurs influençant le prix automobile au Maroc</h2>
-                <p>
-                    Analyse exploratoire de données automobiles afin d’identifier
-                    les facteurs ayant un impact sur le prix (marque, année, motorisation, etc.).
-                </p>
-                <p class="tech">
-                    CSV · Pandas · NumPy · Matplotlib · Spyder
-                </p>
-            </div>
-        </div>
 
-        <!-- PROJET 2 -->
-        <div class="project-card">
-            <div class="gallery">
-        <a href="#GARD1"><img src="images/gard1.png" alt=""></a>
-        <a href="#GARD2"><img src="images/GARD2.png" alt=""></a>
-        <a href="#GARD3"><img src="images/GARD3.png" alt=""></a>
-        <a href="#GARD5"><img src="images/GARD5.png" alt=""></a>
-        <a href="#GARD6"><img src="images/GARD6.png" alt=""></a>
-        <a href="#GAD7"><img src="images/GARD7.png" alt=""></a>
-        <a href="#GARD83"><img src="images/GARD8.png" alt=""></a>
+    <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">Tous</button>
+        <button class="filter-btn" data-filter="vision">Computer Vision</button>
+        <button class="filter-btn" data-filter="ml">Machine Learning</button>
+        <button class="filter-btn" data-filter="nlp">NLP & LLM</button>
+        <button class="filter-btn" data-filter="engineering">Engineering & MLOps</button>
     </div>
-            <div class="project-content">
-                <h2>GardeniaOps – Application de gestion de plantes</h2>
+
+    <div class="projects-grid">
+
+        <!-- 01 - DÉTECTION DE DÉFAUTS SUR CANALISATIONS -->
+        <article class="project-card featured-project" data-category="vision">
+
+            <div class="project-image"
+                 data-gallery-trigger="true"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Ouvrir la galerie du projet Canalisations">
+                <img src="images/test_predictions_grid.png"
+                     alt="Détection de défauts sur une canalisation industrielle"
+                     loading="lazy">
+                <img src="images/confusion_matrix.png"
+                     alt="Matrice de confusion"
+                     class="project-image-overlay"
+                     loading="lazy">
+                <video src="videos/canal (1).mp4"
+                       class="project-video-overlay"
+                       muted
+                       loop
+                       playsinline
+                       preload="metadata"></video>
+                <span class="project-type">Computer Vision</span>
+            </div>
+
+            <div class="project-gallery-data" hidden>
+    <span class="gallery-item" data-type="image"
+          data-src="images/test_predictions_grid.png"
+          data-caption="Détection de défauts sur canalisation"></span>
+
+    <span class="gallery-item" data-type="image"
+          data-src="images/confusion_matrix.png"
+          data-caption="Exemple de détection et de suivi"></span>
+
+    <span class="gallery-item" data-type="video"
+          data-src="videos/canal (1).mp4"
+          data-caption="Démonstration sur vidéo rééle hors image d'entrainements— inspection de canalisation"></span>
+</div>
+
+            <div class="project-body">
+                <p class="project-index">01 / DEEP LEARNING</p>
+                <h3>Détection de défauts sur canalisations industrielles</h3>
+
                 <p>
-                    Déploiement et conteneurisation d’une application de gestion de plantes via Docker (FastAPI, MySQL), avec pipeline CI/CD GitHub Actions et mise en production sur VPS Linux. Mise en place d’une architecture scalable (Nginx, HTTPS, monitoring Grafana/Prometheus) et préparation d’une évolution vers des fonctionnalités MLOps (recommandation intelligente, analyse des besoins des plantes, automatisation basée sur données).
+                    Développement d'un système de détection automatique
+                    de défauts sur des canalisations à partir d'images
+                    et de séquences vidéo.
                 </p>
-                <p class="tech">
-                    Python · Fastapi · react · docker....
+
+                <p>
+                    Le modèle YOLO11s a été fine-tuné pour identifier
+                    six catégories de défauts. Une API permet ensuite
+                    de réaliser des prédictions sur des images et des vidéos,
+                    avec suivi des détections.
                 </p>
-                <a href="https://gardenia-app.fr" class="btn" target="_blank">Voir le projet</a>
+
+                <div class="project-metrics">
+                    <div><strong>95,2 %</strong><span>mAP@50</span></div>
+                    <div><strong>73,6 %</strong><span>mAP@50-95</span></div>
+                    <div><strong>6</strong><span>Classes</span></div>
+                </div>
+
+                <div class="tech-list">
+                    <span>Python</span>
+                    <span>YOLO11s</span>
+                    <span>ONNX</span>
+                    <span>ByteTrack</span>
+                    <span>FastAPI</span>
+                    <span>Docker</span>
+                </div>
+
+                <div class="project-links">
+                    <a href="https://github.com/LYNNHO1902/computer-vision-steel-pipe" class="project-link link-placeholder" aria-disabled="true">
+                        GitHub du projet ↗
+                    </a>
+                    <button type="button" class="project-link demo-trigger" data-open-demo="true">
+                        Voir la démonstration ↗
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <!-- 02 - DÉTECTION DE FUITES DE GAZ -->
+        <article class="project-card" data-category="vision">
+
+            <div class="project-image"
+                 data-gallery-trigger="true"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Ouvrir la galerie du projet Détection de fuites de gaz">
+                <img src="images/val_batch0_pred.jpg"
+                     alt="Détection de fuite de gaz sur imagerie thermique"
+                     loading="lazy">
+                <span class="project-type">Computer Vision</span>
+            </div>
+
+            <div class="project-gallery-data" hidden>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/val_batch0_pred.jpg"
+                      data-caption="Prédictions sur imagerie thermique"></span>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/val_batch0_pred2.jpg"
+                      data-caption="Deuxième exemple de détection"></span>
+            </div>
+
+            <div class="project-body">
+                <p class="project-index">02 / DEEP LEARNING</p>
+                <h3>Détection de fuites de gaz par imagerie thermique</h3>
+
+                <p>
+                    Expérimentation d'un modèle de détection YOLO11s
+                    appliqué à des images thermiques et OGI afin
+                    de localiser visuellement des fuites de gaz.
+                </p>
+
+                <p>
+                    Le projet explore également les possibilités
+                    d'intégration du modèle dans un scénario d'inspection
+                    industrielle assistée par drone.
+                </p>
+
+                <div class="project-metrics">
+                    <div><strong>98,2 %</strong><span>mAP@50*</span></div>
+                    <div><strong>74,3 %</strong><span>mAP@50-95*</span></div>
+                </div>
+
+                <p class="metric-note">
+                    *Meilleurs résultats observés lors des expérimentations
+                    de validation, à contextualiser selon le jeu de données.
+                </p>
+
+                <div class="tech-list">
+                    <span>Python</span>
+                    <span>YOLO11s</span>
+                    <span>PyTorch</span>
+                    <span>Thermal Imaging</span>
+                    <span>ONNX</span>
+                </div>
+
+                <div class="project-links">
+                    <a href="https://github.com/LYNNHO1902/gaz-leake" class="project-link link-placeholder" aria-disabled="true">
+                        GitHub du projet ↗
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 03 - DOCUVOICE -->
+        <article class="project-card" data-category="nlp">
+
+            <div class="project-image"
+                 data-gallery-trigger="true"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Ouvrir la galerie du projet DocuVoice">
+                <img src="images/DocuVoice1.png"
+                     alt="Interface de l'application DocuVoice"
+                     loading="lazy">
+                <img src="images/DocuVoice2.png"
+                     alt="Interface de l'application DocuVoice"
+                     loading="lazy">
+                 <img src="images/DocuVoice3.png"
+                     alt="Interface de l'application DocuVoice"
+                     loading="lazy">
+                    <video src="videos/audioDocuVoice.mp4"
+                       class="project-video-overlay"
+                       muted
+                       loop
+                       playsinline
+                       preload="metadata"></video>
+                <span class="project-type">Speech AI</span>
+            </div>
+
+           <div class="project-gallery-data" hidden>
+    <span class="gallery-item" data-type="image"
+          data-src="images/DocuVoice1.png"
+          data-caption="Interface de DocuVoice"></span>
+
+    <span class="gallery-item" data-type="image"
+          data-src="images/DocuVoice2.png"
+          data-caption="Fonctionnalités de l'application"></span>
+
+    <span class="gallery-item" data-type="image"
+          data-src="images/DocuVoice3.png"
+          data-caption="Résultat de la génération audio"></span>
+
+    <span class="gallery-item" data-type="video"
+          data-src="videos/audioDocuVoice.mp4"
+          data-caption="Démonstration vidéo — DocuVoice"></span>
+</div>
+
+            <div class="project-body">
+                <p class="project-index">03 / IA GÉNÉRATIVE</p>
+                <h3>DocuVoice — Document to Audio</h3>
+
+                <p>
+                    Application permettant de transformer des documents
+                    numériques PDF, DOCX et TXT en fichiers audio.
+                </p>
+
+                <p>
+                    Le pipeline réalise l'extraction du contenu,
+                    le nettoyage du texte, sa segmentation, la synthèse
+                    vocale avec Qwen3-TTS et l'assemblage des fichiers audio.
+                </p>
+
+                <div class="tech-list">
+                    <span>Python</span>
+                    <span>Qwen3-TTS</span>
+                    <span>PyTorch</span>
+                    <span>Streamlit</span>
+                    <span>Google Colab</span>
+                    <span>GPU T4</span>
+                </div>
+
+                <div class="project-links">
+                    <a href="https://github.com/LYNNHO1902/synthese-vocale-tts-" class="project-link link-placeholder" aria-disabled="true">
+                        GitHub du projet ↗
+                    </a>
+                    <button type="button" class="project-link demo-trigger" data-open-demo="true">
+                        Voir la démonstration ↗
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <!-- 04 - RAG -->
+        <article class="project-card" data-category="nlp">
+
+            <div class="project-image"
+                 data-gallery-trigger="true"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Ouvrir la galerie du projet RAG">
+                <img src="images/fit2.png"
+                     alt="Interface de l'assistant conversationnel RAG"
+                     loading="lazy">
+                <img src="images/fit3.png"
+                     alt="Interface de l'assistant conversationnel RAG"
+                     loading="lazy">
+                 <img src="images/fit4.png"
+                     alt="Interface de l'assistant conversationnel RAG"
+                     loading="lazy">
+                <span class="project-type">NLP & LLM</span>
+            </div>
+
+            <div class="project-gallery-data" hidden>
+    <span class="gallery-item" data-type="image"
+          data-src="images/fit2.png"
+          data-caption="Interface de l'assistant RAG"></span>
+
+    <span class="gallery-item" data-type="image"
+          data-src="images/fit3.png"
+          data-caption="Interaction avec l'assistant"></span>
+
+    <span class="gallery-item" data-type="image"
+          data-src="images/fit4.png"
+          data-caption="Résultat de la recherche documentaire"></span>
+</div>
+
+            <div class="project-body">
+                <p class="project-index">04 / IA GÉNÉRATIVE</p>
+                <h3>Assistant conversationnel basé sur le RAG</h3>
+
+                <p>
+                    Conception d'un assistant capable de répondre
+                    à des questions à partir d'un corpus documentaire.
+                </p>
+
+                <p>
+                    Le système combine recherche sémantique,
+                    récupération de passages pertinents et génération
+                    de réponses par un modèle de langage externe.
+                </p>
+
+                <div class="tech-list">
+                    <span>Python</span>
+                    <span>LLM</span>
+                    <span>Embeddings</span>
+                    <span>ChromaDB</span>
+                    <span>Groq API</span>
+                </div>
+
+                <div class="project-links">
+                    <a href="https://github.com/LYNNHO1902/RAG-IA" class="project-link link-placeholder" aria-disabled="true">
+                        GitHub du projet ↗
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 05 - RECOMMANDATION DE LIVRES -->
+        <article class="project-card" data-category="ml">
+
+            <div class="project-image"
+                 data-gallery-trigger="true"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Ouvrir la galerie du système de recommandation">
+                <img src="images/BOOK1.png"
+                     alt="Interface du système de recommandation"
+                     loading="lazy">
+                <img src="images/BOOK2.png"
+                     alt="Interface du système de recommandation"
+                     loading="lazy">
+                <img src="images/BOOK3.png"
+                     alt="Interface du système de recommandation"
+                     loading="lazy">
+                <img src="images/BOOK4.png"
+                     alt="Explication d'une recommandation"
+                     loading="lazy">
+                <span class="project-type">Machine Learning</span>
+            </div>
+
+            <div class="project-gallery-data" hidden>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/BOOK1.png"
+                      data-caption="Interface du système de recommandation"></span>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/BOOK2.png"
+                      data-caption="Interface du système de recommandation"></span>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/BOOK3.png"
+                      data-caption="Interface du système de recommandation"></span>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/BOOK4.png"
+                      data-caption="Explication d'une recommandation"></span>
+            </div>
+
+            <div class="project-body">
+                <p class="project-index">05 / RECOMMENDATION SYSTEM</p>
+                <h3>Système de recommandation de livres</h3>
+
+                <p>
+                    Développement d'un système de recommandation
+                    basé sur la similarité entre les résumés de livres.
+                </p>
+
+                <p>
+                    Le pipeline utilise TF-IDF pour la représentation
+                    textuelle, des méthodes de réduction dimensionnelle
+                    et de clustering pour explorer le catalogue.
+                    Une approche explicative met en évidence
+                    les termes contribuant aux recommandations.
+                </p>
+
+                <div class="project-metrics">
+                    <div><strong>13 278</strong><span>Livres</span></div>
+                    <div><strong>30</strong><span>Clusters</span></div>
+                    <div><strong>50 000</strong><span>Features TF-IDF</span></div>
+                </div>
+
+                <div class="tech-list">
+                    <span>Python</span>
+                    <span>Scikit-learn</span>
+                    <span>TF-IDF</span>
+                    <span>SVD</span>
+                    <span>Clustering</span>
+                    <span>Streamlit</span>
+                </div>
+
+                <div class="project-links">
+                    <a href="https://github.com/LYNNHO1902/recommandation-de-livre" class="project-link link-placeholder" aria-disabled="true">
+                        GitHub du projet ↗
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 06 - RADIOGRAPHIES -->
+        <article class="project-card" data-category="vision">
+
+            <div class="project-image"
+                 data-gallery-trigger="true"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Ouvrir la galerie du projet radiographies">
+                <img src="images/data-radio.png"
+                     alt="Projet d'analyse de radiographies"
+                     loading="lazy">
+                <img src="images/data-augmentation-radio.png"
+                     alt="Projet d'analyse de radiographies"
+                     loading="lazy">
+                <span class="project-type">Deep Learning</span>
+            </div>
+
+           <div class="project-gallery-data" hidden>
+    <span class="gallery-item" data-type="image"
+          data-src="images/data-radio.png"
+          data-caption="Exemple d'analyse radiographique"></span>
+
+    <span class="gallery-item" data-type="image"
+          data-src="images/data-augmentation-radio.png"
+          data-caption="Exemple de données après augmentation"></span>
+</div>
+
+            <div class="project-body">
+                <p class="project-index">06 / MEDICAL IMAGING</p>
+                <h3>Analyse de radiographies</h3>
+
+                <p>
+                    Projet de vision par ordinateur appliqué
+                    à l'analyse d'images radiographiques.
+                    Exploration de techniques de Deep Learning
+                    pour identifier des anomalies visuelles.
+                </p>
+
+                <div class="tech-list">
+                    <span>Python</span>
+                    <span>Deep Learning</span>
+                    <span>Computer Vision</span>
+                </div>
+
+                <div class="project-links">
+                    <a href="https://github.com/LYNNHO1902/radio" class="project-link link-placeholder" aria-disabled="true">
+                        GitHub du projet ↗
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 07 - CAT VS DOG -->
+        <article class="project-card" data-category="vision">
+
+            <div class="project-image"
+                 data-gallery-trigger="true"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Ouvrir la galerie du projet Cat vs Dog">
+                <img src="images/RESULT-cat.png"
+                     alt="Classification d'images de chats et de chiens"
+                     loading="lazy">
+                 <img src="images/courbes-cat.png"
+                     alt="Classification d'images de chats et de chiens"
+                     loading="lazy">
+                <span class="project-type">Transfer Learning</span>
+            </div>
+
+           <div class="project-gallery-data" hidden>
+    <span class="gallery-item" data-type="image"
+          data-src="images/RESULT-cat.png"
+          data-caption="Résultat de la classification Cat vs Dog"></span>
+
+    <span class="gallery-item" data-type="image"
+          data-src="images/courbes-cat.png"
+          data-caption="Courbes d'entraînement du modèle"></span>
+</div>
+            <div class="project-body">
+                <p class="project-index">07 / DEEP LEARNING</p>
+                <h3>Classification d'images — Cat vs Dog</h3>
+
+                <p>
+                    Développement d'un classificateur d'images
+                    distinguant les chats et les chiens à partir
+                    d'un réseau pré-entraîné MobileNetV2.
+                </p>
+
+                <p>
+                    Mise en pratique du Transfer Learning
+                    pour adapter un modèle existant à une tâche
+                    de classification d'images.
+                </p>
+
+                <div class="tech-list">
+                    <span>Python</span>
+                    <span>MobileNetV2</span>
+                    <span>TensorFlow</span>
+                    <span>Keras</span>
+                    <span>Transfer Learning</span>
+                </div>
+
+                <div class="project-links">
+                  <a href="https://github.com/LYNNHO1902/dog-cat-deep-learning-transfer-learning" target="_blank" rel="noopener noreferrer">GitHub du projet ↗</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 08 - GARDENIA OPS -->
+        <article class="project-card" data-category="engineering">
+
+            <div class="project-image"
+                 data-gallery-trigger="true"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Ouvrir la galerie GardeniaOps">
+                <img src="images/gard1.png"
+                     alt="Interface de GardeniaOps"
+                     loading="lazy">
+                <span class="project-type">Software Engineering & MLOps</span>
+            </div>
+
+            <div class="project-gallery-data" hidden>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/gard1.png"
+                      data-caption="Interface GardeniaOps"></span>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/GARD2.png"
+                      data-caption="Vue de l'application"></span>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/GARD3.png"
+                      data-caption="Vue de l'application"></span>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/GARD5.png"
+                      data-caption="Vue de l'application"></span>
+            </div>
+
+            <div class="project-body">
+                <p class="project-index">08 / ENGINEERING</p>
+                <h3>GardeniaOps — Application de gestion de plantes</h3>
+
+                <p>
+                    Développement et déploiement d'une application
+                    full-stack avec une architecture multi-services.
+                </p>
+
+                <p>
+                    Mise en place de la conteneurisation,
+                    d'un pipeline CI/CD, d'un reverse proxy,
+                    de la sécurisation HTTPS et d'une supervision
+                    avec Grafana et Prometheus.
+                </p>
+
+                <div class="tech-list">
+                    <span>Python</span>
+                    <span>FastAPI</span>
+                    <span>React</span>
+                    <span>MySQL</span>
+                    <span>Docker</span>
+                    <span>GitHub Actions</span>
+                    <span>Ansible</span>
+                    <span>Grafana</span>
+                </div>
+
+                <div class="project-links">
+                    <a href="https://github.com/LYNNHO1902/gardenia-ops"
+                       class="project-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Voir le projet ↗
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 09 - HOUSE PRICE -->
+        <article class="project-card" data-category="ml">
+
+            <div class="project-image"
+                 data-gallery-trigger="true"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Ouvrir la galerie du projet immobilier">
+                <img src="images/imo1.png"
+                     alt="Application de prédiction immobilière"
+                     loading="lazy">
+                <span class="project-type">Machine Learning</span>
+            </div>
+
+            <div class="project-gallery-data" hidden>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/imo1.png"
+                      data-caption="Application de prédiction immobilière"></span>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/imo2.png"
+                      data-caption="Exemple de prédiction"></span>
+            </div>
+
+            <div class="project-body">
+                <p class="project-index">09 / SUPERVISED LEARNING</p>
+                <h3>Prédiction du prix immobilier</h3>
+
+                <p>
+                    Développement d'un modèle Random Forest
+                    pour estimer le prix d'un bien immobilier
+                    à partir de ses caractéristiques.
+                </p>
+
+                <p>
+                    Le travail comprend la préparation des données,
+                    le feature engineering, l'évaluation du modèle
+                    et l'intégration dans une application Flask.
+                </p>
+
+                <div class="project-metrics">
+                    <div><strong>0,64</strong><span>R²</span></div>
+                    <div><strong>166 902</strong><span>RMSE</span></div>
+                </div>
+
+                <div class="tech-list">
+                    <span>Python</span>
+                    <span>Scikit-learn</span>
+                    <span>Random Forest</span>
+                    <span>Pandas</span>
+                    <span>Flask</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 10 - AUTOMOTIVE EDA -->
+        <article class="project-card" data-category="ml">
+
+            <div class="project-image"
+                 data-gallery-trigger="true"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Ouvrir la galerie de l'analyse automobile">
+                <img src="images/pcarburant.png"
+                     alt="Analyse exploratoire des prix automobiles"
+                     loading="lazy">
+                <span class="project-type">Data Analysis</span>
+            </div>
+
+            <div class="project-gallery-data" hidden>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/pcarburant.png"
+                      data-caption="Analyse des prix selon le carburant"></span>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/pannee.png"
+                      data-caption="Analyse par année"></span>
+                <span class="gallery-item" data-type="image"
+                      data-src="images/pmodele.png"
+                      data-caption="Analyse par modèle"></span>
+            </div>
+
+            <div class="project-body">
+                <p class="project-index">10 / EXPLORATORY DATA ANALYSIS</p>
+                <h3>Analyse des prix automobiles au Maroc</h3>
+
+                <p>
+                    Analyse exploratoire d'un jeu de données automobiles
+                    afin d'étudier l'influence de plusieurs caractéristiques
+                    sur les prix des véhicules.
+                </p>
+
+                <p>
+                    Exploration, nettoyage, visualisation et analyse
+                    des relations entre les variables.
+                </p>
+
+                <div class="tech-list">
+                    <span>Python</span>
+                    <span>Pandas</span>
+                    <span>NumPy</span>
+                    <span>Matplotlib</span>
+                </div>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- COMPÉTENCES -->
+<section id="skills" class="section skills-section">
+    <div class="section-heading">
+        <p class="eyebrow">ENVIRONNEMENT TECHNIQUE</p>
+        <h2>Compétences techniques</h2>
+        <p>Technologies et outils mobilisés au fil de mes projets.</p>
+    </div>
+
+    <div class="skills-grid">
+        <div class="skill-card">
+            <h3>Langages & Data</h3>
+            <div class="skill-tags">
+                <span>Python</span><span>SQL</span><span>Pandas</span>
+                <span>NumPy</span><span>Matplotlib</span>
             </div>
         </div>
 
-        <!-- PROJET 3 -->
-        <div class="project-card">
-            
-            <div class="project-content">
-                <h2>Chatbot intelligent – NLP & LLM</h2>
-                <p>
-                    Prototype de chatbot basé sur les modèles de type Transformers,
-                    conçu pour comprendre et générer des réponses en langage naturel.
-                </p>
-                <p class="tech">
-                    NLP · Transformers · LLM
-                </p>
+        <div class="skill-card">
+            <h3>Machine Learning</h3>
+            <div class="skill-tags">
+                <span>Scikit-learn</span><span>XGBoost</span>
+                <span>Random Forest</span><span>Clustering</span>
+                <span>Feature Engineering</span>
             </div>
         </div>
 
-        <!-- PROJET 4 -->
-        <div class="project-card highlight">
-               <div class="gallery">
-        <a href="#IMMO1"><img src="images/imo1.png" alt=""></a>
-        <a href="#IMMO2"><img src="images/immo2.png" alt=""></a>
-        <a href="#IMMO3"><img src="images/IMMO3.png" alt=""></a>
-        <a href="#IMMO4"><img src="images/immo4.png" alt=""></a>
-        </div>
-            <div class="project-content">
-                <h2>Prédiction du prix immobilier</h2>
-                <p>
-                    Modèle de machine learning permettant de prédire le prix d’un bien immobilier
-                    à partir de plusieurs caractéristiques. Application déployée avec Flask.
-                </p>
-                <p class="tech">
-                    Scikit-learn · Random Forest · MSE · RMSE · Flask · HTML · CSS
-                </p>
-                <a href="https://f6673578-b4a3-478f-966c-6b197822b4ff-00-3qk1d9pz0o5yu.janeway.replit.dev/" class="btn" target="_blank">Voir le projet</a>
+        <div class="skill-card">
+            <h3>Deep Learning & IA</h3>
+            <div class="skill-tags">
+                <span>PyTorch</span><span>TensorFlow</span>
+                <span>Keras</span><span>YOLO</span>
+                <span>MobileNetV2</span><span>Transformers</span>
+                <span>LLM</span><span>RAG</span>
             </div>
         </div>
 
-        <!-- PROJET 5 -->
-        <div class="project-card">
-             <div class="gallery">
-        <a href="#BREAST1"><img src="images/BREAST_CANCER.png" alt=""></a>
-        <a href="#BREAST2"><img src="images/breast 2.png" alt=""></a>
-        <a href="#BREAST3"><img src="images/GENERATE_predict.png" alt=""></a>
-        <a href="#BREAST4"><img src="images/SIGMOIDE.png" alt=""></a>
-        <a href="#BREAST5"><img src="images/ROC CURVE.png" alt=""></a>
-        <a href="#BREAST6"><img src="images/precision_et_recall.png" alt=""></a>
-        </div>
-            <div class="project-content">
-                <h2>Classification du cancer du sein</h2>
-                <p>
-                    Modèle de régression logistique appliqué à un dataset médical
-                    pour la détection du cancer du sein avec évaluation par ROC et AUC.
-                </p>
-                <p class="tech">
-                    Scikit-learn · Régression logistique · ROC Curve · AUC
-                </p>
+        <div class="skill-card">
+            <h3>Backend & Applications</h3>
+            <div class="skill-tags">
+                <span>FastAPI</span><span>Flask</span>
+                <span>Streamlit</span><span>MySQL</span>
+                <span>ChromaDB</span>
             </div>
         </div>
 
-    </section>
-<section class="documentation">
-    <h2>Documentation des projets</h2>
-
-    <div class="doc-cards">
-
-        <!-- DOC PROJET 1 -->
-        <div class="doc-card">
-            <h3>Analyse des facteurs influençant le prix automobile</h3>
-            <p>
-                Analyse exploratoire sur le dataset automobile du Maroc pour identifier 
-                les facteurs influençant le prix (marque, année, motorisation, etc.).
-            </p>
-            <p class="tech">CSV · Pandas · NumPy · Matplotlib</p>
-            <ul>
-                <li>Exploration des données et nettoyage des outliers</li>
-                <li>Visualisation des corrélations</li>
-                <li>Insights sur les prix en fonction des marques et années</li>
-            </ul>
+        <div class="skill-card">
+            <h3>MLOps & DevOps</h3>
+            <div class="skill-tags">
+                <span>Docker</span><span>Git</span>
+                <span>GitHub Actions</span><span>MLflow</span>
+                <span>ONNX</span><span>Ansible</span>
+                <span>Prometheus</span><span>Grafana</span>
+                <span>Linux</span>
+            </div>
         </div>
 
-        <!-- DOC PROJET 2 -->
-        <div class="doc-card">
-            <h3>GardeniaOps – Gestion de plantes </h3>
-            <p>
-                 industrialisation d’une application full-stack de gestion de plantes (Python/FastAPI, MySQL) via Docker
-                 et architecture multi-services. Mise en place d’un pipeline CI/CD avec GitHub Actions, déploiement automatisé sur VPS Linux, reverse proxy Nginx et sécurisation (HTTPS, firewall, authentification JWT). 
-                 Intégration de pratiques de supervision avec Grafana et Prometheus.
-                 Dans une approche MLOps, plusieurs améliorations sont envisagées :
+        <div class="skill-card">
+            <h3>Environnements</h3>
+            <div class="skill-tags">
+                <span>VS Code</span><span>Google Colab</span>
+                <span>Jupyter</span><span>GitHub</span>
+            </div>
+        </div>
+    </div>
+</section>
 
-                Système de recommandation intelligent : suggestion automatique de plantes adaptées au climat,
-                    à la saison et au profil utilisateur
-                    Prédiction des besoins en arrosage : modèle de machine learning basé sur les données historiques et environnementales
-            </p>
-            <p class="tech">Python · Fastapi · react · docker. deep-learning(futur)</p>
-            <ul>
-                <li>Gestion des plantes via une base de données MySQL</li>
-                <li>Interface responsive et conviviale</li>
-                <li>Fonctionnalités de profil utilisateur et gestion du jardin</li>
-            </ul>
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+    <div class="contact-content">
+        <p class="eyebrow">ÉCHANGEONS</p>
+
+        <h2>Construisons des solutions utiles avec l'IA.</h2>
+
+        <p>
+            Vous souhaitez échanger autour du Machine Learning,
+            du Deep Learning ou d'un projet d'intelligence artificielle ?
+            N'hésitez pas à me contacter.
+        </p>
+
+        <div class="contact-actions">
+            <a href="mailto:lynnhoingaga@gmail.com" class="btn btn-primary">
+                Me contacter par email
+            </a>
+
+            <a href="https://www.linkedin.com/in/lynnho-ingaga-39716732b/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-secondary">
+                LinkedIn
+            </a>
         </div>
 
-        <!-- DOC PROJET 3 -->
-        <div class="doc-card">
-            <h3>Chatbot intelligent – NLP & LLM</h3>
-            <p>
-                Prototype de chatbot utilisant des modèles de type Transformers 
-                pour répondre en langage naturel(modele non complet actuellement).
-            </p>
-            <p class="tech">NLP · Transformers · LLM</p>
-            <ul>
-                <li>Compréhension des intentions de l’utilisateur</li>
-                <li>Génération de réponses contextuelles</li>
-                <li>Base pour déploiement futur dans des applications réelles</li>
-            </ul>
-        </div>
-
-        <!-- DOC PROJET 4 -->
-        <div class="doc-card">
-            <h3>Prédiction du prix immobilier</h3>
-            <p>
-                Modèle Random Forest prédisant le prix d’un bien immobilier à partir 
-                de ses caractéristiques. Déployé avec Flask pour test interactif.
-            </p>
-            <p class="tech">Scikit-learn · Random Forest · RMSE 166k · R² 64%</p>
-            <ul>
-                <li>Variables principales : superficie, nombre de chambres, salles de bain, étage, vue, âge, etc.</li>
-                <li>Les variables catégorielles de localisation (ville, rue) étaient inutilisables en prod, 
-                seule la variable Zip-code est conservée</li>
-                <li>Exemple d’utilisation : l’utilisateur entre la superficie, chambres, salles de bain, Zip-code, date,la vue sur l'eau(0 NON 1 oui),la qualité_vue,l etat general vont de 1 a 5 le codezip généralement entre 5 ou 6 chiffres(voir sur internet les codes en fonction des villes souhaitées)</li>
-                <li>Note : modèle donne un R² de 0.64 – raisonnable mais pas parfait</li>
-                <li>déployer via replit pour un test rapide</li>
-            </ul>
-        </div>
-
-        <!-- DOC PROJET 5 -->
-        <div class="doc-card">
-            <h3>Classification du cancer du sein(apprentissage plateforme coursera)</h3>
-            <p>
-                Modèle de régression logistique pour détecter la présence de cancer 
-                à partir de données médicales via import load_breast_cancer module de scikit-learn.
-            </p>
-            <p class="tech">Scikit-learn · Régression logistique · ROC · AUC</p>
-            <ul>
-                <li>Importation des données depuis scikit-learn</li>
-                <li>Evaluation avec courbe ROC et AUC</li>
-                <li>Prétraitement des données et normalisation</li>
-            </ul>
-        </div>
-
+        <p class="contact-email">lynnhoingaga@gmail.com</p>
     </div>
 </section>
 
 </main>
 
-<footer id="contact" class="footer">
-    <h2>Contact</h2>
-    <p> Email : lynnhoingaga@gmail.com</p>
-    <p> Téléphone : +33 6 22 14 60 10</p>
-    <p> LinkedIn : <a href="https://www.linkedin.com/in/lynnho-ingaga-39716732b/" target="_blank">profil</a></p>
-    <p> 2026 – Portfolio INGAGA LYNNHO Data & IA</p>
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 Lynnho INGAGA — Data & Intelligence Artificielle</p>
+
+    <div class="footer-links">
+        <a href="https://github.com/LYNNHO1902/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/lynnho-ingaga-39716732b/"
+           target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:lynnhoingaga@gmail.com">Email</a>
+    </div>
 </footer>
 
-<div id="auto1" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/pcarburant.png">
-    <a href="#auto2" class="next">›</a>
+<!-- GALERIE MODALE : UNE SEULE POUR TOUS LES PROJETS -->
+<div class="gallery-modal" id="projectGallery" aria-hidden="true">
+
+    <div class="gallery-backdrop" data-gallery-close></div>
+
+    <section class="gallery-dialog"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="galleryTitle"
+             tabindex="-1">
+
+        <button class="gallery-close"
+                type="button"
+                data-gallery-close
+                aria-label="Fermer la galerie">
+            ×
+        </button>
+
+        <div class="gallery-heading">
+            <p class="eyebrow">EXPLORER LE PROJET</p>
+            <h2 id="galleryTitle">Galerie du projet</h2>
+            <p class="gallery-caption" id="galleryCaption"></p>
+        </div>
+
+        <div class="gallery-stage">
+            <button class="gallery-arrow gallery-prev"
+                    type="button"
+                    aria-label="Média précédent">
+                ‹
+            </button>
+
+            <div class="gallery-viewer" id="galleryViewer"></div>
+
+            <button class="gallery-arrow gallery-next"
+                    type="button"
+                    aria-label="Média suivant">
+                ›
+            </button>
+        </div>
+
+        <div class="gallery-footer">
+            <span class="gallery-counter" id="galleryCounter">1 / 1</span>
+            <div class="gallery-dots"
+                 id="galleryDots"
+                 aria-label="Navigation dans la galerie">
+            </div>
+        </div>
+    </section>
 </div>
 
-<div id="auto2" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/pannee.png">
-    <a href="#auto3" class="next">›</a>
-</div>
-
-<div id="auto3" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/pmodele.png">
-</div>
-<div id="GARD1" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/gard1.png">
-    <a href="#GARD2" class="next">›</a>
-</div>
-<div id="GARD2" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/GARD2.png">
-    <a href="#GARD3" class="next">›</a>
-    </div>
-    <div id="GARD3" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/GARD3.png">
-    <a href="#GARD4" class="next">›</a>
-    </div>
-    <div id="GARD4" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/GARD4.png">
-    <a href="#GARD5" class="next">›</a>
-    </div>
-    <div id="GARD5" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/GARD5.png">
-    <a href="#GARD6" class="next">›</a>
-    </div>
-    <div id="GARD6" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/GARD6.png">
-    <a href="#GARD7" class="next">›</a>
-    </div>
-    <div id="GARD7" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/GARD7.png">
-    <a href="#GARD8" class="next">›</a>
-    </div>
-    <div id="GARD8" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/GARD8.png">
-    
-    </div>
-<div id="BREAST1" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/BREAST_CANCER.png">
-    <a href="#BREAST2" class="next">›</a>
-</div>
-<div id="BREAST2" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/breast 2.png">
-    <a href="#BREAST3" class="next">›</a>
-    </div>
-    <div id="BREAST3" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/GENERATE_predict.png">
-    <a href="#BREAST4" class="next">›</a>
-    </div>
-    <div id="BREAST4" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/SIGMOIDE.png">
-    <a href="#BREAST5" class="next">›</a>
-    </div>
-    <div id="BREAST5" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/ROC CURVE.png">
-    <a href="#BREAST6" class="next">›</a>
-    </div>
-    <div id="BREAST6" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/precision_et_recall.png">
-    
-</div>
-    <div id="IMMO1" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/imo1.png">
-    <a href="#IMMO2" class="next">›</a>
-    </div>
-    <div id="IMMO2" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/immo2.png">
-    <a href="#IMMO3" class="next">›</a>
-    </div>
-    <div id="IMMO3" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/IMMO3.png">
-    <a href="#IMMO4" class="next">›</a>
-    </div>
-    <div id="IMMO4" class="lightbox">
-    <a href="#_" class="close">×</a>
-    <img src="images/immo4.png">
-    </div>
 </body>
 </html>
